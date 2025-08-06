@@ -1,0 +1,201 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    box-sizing: border-box;
+}
+img{
+    max-width: 100%;
+}
+body{
+    background-color:#e3e3e1;
+    margin: 0;
+    font-family: "Montserrat", sans-serif;
+}
+.layout {
+    background-color: rgb(244, 243, 243);
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 100px;
+
+    
+
+    padding:100px 100px 30px  ;
+
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 14px;
+    align-items: center;
+}
+
+h1{
+    margin: 0;
+    font-size: 50px;
+    font-weight:900;
+    max-width: 620px;
+    text-align: center;
+    text-transform: capitalize;
+    line-height: 50px;
+
+}
+
+.review {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+    align-items: center;
+}
+ .review img{
+    width: 30px;  
+}
+.review span{
+    font-weight: 600;
+    font-size: 22px;
+    margin-left: 20px;
+}
+
+h6{
+    margin: 0;
+    color: red;
+    font-size: 30px;
+    font-weight: 500;
+    margin-bottom: 18px;
+}
+
+p{
+    font-size: 24px;
+    line-height: 30px;
+    text-align: center;
+}
+.btn{
+    background-color: #0097E1;
+    width: 100%;
+    color: #fff;
+    font-size: 22px;
+    text-decoration: none;
+    text-align: center;
+    padding: 20px 100px;
+    font-weight: 700;
+    border-radius: 6px;
+
+   
+}
+.trustpilot{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.trustpilot span{
+    font-size: 17px;
+    font-weight: 500;
+} 
+.trustpilot img{
+    max-width: 200px;
+}
+
+h2{
+    font-size: 40px;
+    font-weight:800;
+    margin: 0;
+    margin-bottom: 20px;
+    text-align: center;
+   
+}
+
+.text-shadow{
+     text-shadow:-5px 5px 30px rgba(0, 0, 0, 0.338) ;
+}
+
+h4{
+    margin: 0;
+    font-size: 22px;
+    max-width: 400px;
+    text-align: center;
+}
+
+.btnlayout{
+    background-color: rgb(244, 243, 243);
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 50px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 14px;
+    align-items: center;
+
+}
+.btnlayout a{
+    background: #3870f2;
+    background: linear-gradient(180deg, rgba(56, 112, 242, 1) 35%, rgba(8, 36, 194, 1) 60%, rgba(19, 46, 194, 1) 100%, rgba(0, 0, 0, 1) 80%);1) 100%);
+    width: 100%;
+    color: #fff;
+    font-size: 32px;
+    text-decoration: none;
+    text-align: center;
+    padding: 20px 200px;
+    font-weight: 700;
+    text-transform:uppercase;
+
+   
+}
+
+.badeg{
+    display: flex;
+    gap: 20px;
+    max-width: 600px;
+    align-items: center;
+}
+.badeg img{
+    max-width: 100px;
+}
+.badeg span{
+    font-size: 30px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.banner1{
+    max-width: 600px;
+    border-radius: 8px;
+    margin: 30px 0;
+    
+}
+
+.feedback{
+    display: flex;
+    gap: 10px;
+    max-width: 600px;
+    margin-top: 40px;
+}
+
+.customer{
+    max-width: 100px;
+}
+.customer img{
+    border-radius: 100%;
+    aspect-ratio: 1/1;
+    
+}
+.feedbackbox{}
+.feedbackbox  .feedbackcontent{
+    background-color: #e4e4e4;
+    padding: 40px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+.feedbackbox  .feedbackcontent h3{
+    max-resolution: 0;
+}
+.feedbackbox  .feedbackcontent p{
+    text-align: left;
+    font-size: 18x;
+    font-weight: 600;
+}
+}
+
+
